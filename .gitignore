@@ -1,0 +1,45 @@
+# ── Secrets & credentials ─────────────────────────────────────────────────────
+*.json
+.env
+.env.*
+!.env.example
+
+# ── One-off utility / deployment scripts (contain server credentials) ─────────
+analyse_refs.py
+check_and_fix.py
+check_deps.py
+debug_gemini.py
+deploy_geo.py
+fetch_secrets.py
+fix_footage.py
+fix_pipeline.py
+fix_visibility.py
+get_youtube_token.py
+read_assembler.py
+run_pipeline.py
+test_flag.py
+update_env.py
+upload_and_run.py
+
+# ── Old / superseded versions ─────────────────────────────────────────────────
+video_assembler.py
+youtube_uploader.py
+script_generator.py
+deduplicator.py
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# ── Claude internal ───────────────────────────────────────────────────────────
+.claude/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
